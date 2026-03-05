@@ -45,7 +45,7 @@ GET /?atco=450018537&service=542&query=next-arrival
   "line": "542",
   "scheduled": "2026-03-05T09:56:00Z"
 }
-'''
+```
 
 ## Running
 
